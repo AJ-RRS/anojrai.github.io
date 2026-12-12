@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AJ — Anoj Rai</title>
+<meta name="description" content="Personal website of Anoj Rai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="name" href="index.html">Anoj Rai</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Primary">
+      <ul class="menu">
+        <li class="dd">
+          <button class="dd-btn" type="button" aria-expanded="false">About<span class="caret" aria-hidden="true"></span></button>
+          <ul class="dd-menu">
+            <li><a href="index.html#about">About Me</a></li>
+            <li class="dd">
+              <div class="dd-row"><a href="hobbies.html">Hobbies</a><button class="chev" type="button" aria-expanded="false" aria-label="Show hobbies menu"><span class="caret" aria-hidden="true"></span></button></div>
+              <ul class="dd-menu">
+                <li><a href="hobbies.html#learning">Learning</a></li>
+                <li><a href="hobbies.html#ai">Playing with AI</a></li>
+                <li><a href="hobbies.html#music">Music</a></li>
+                <li><a href="hobbies.html#writing">Writing</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="thoughts.html">Thoughts</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <main>
+    <div class="hero">
+      <h1 class="aj" aria-label="AJ, Anoj Rai">
+        <svg viewBox="100 220 1130 700" role="img" aria-hidden="true" focusable="false">
+          <path class="n a" d="M454 255H560L718 543L579 597L512 467L395 683C300 733 210 795 136 862Z"/>
+          <path class="n a" d="M745 595L893 881H708L611 680C660 645 705 620 745 595Z"/>
+          <path class="n j" d="M1034 255H1198V640C1198 780 1110 881 960 881H931L863 750H930C1010 750 1034 700 1034 640Z"/>
+          <path class="o" d="M132 882C250 775 380 700 520 640C650 585 760 540 897 497C800 540 700 590 620 645C500 720 400 790 324 882Z"/>
+        </svg>
+      </h1>
+      <div class="tag">
+        <figure class="avatar" tabindex="0">
+          <!-- Put your photo at images/photo.jpg (or change the src below) -->
+          <img src="images/photo.jpg" alt="Portrait of Anoj Rai" width="320" height="320">
+          <span class="avatar-fallback" aria-hidden="true">AJ</span>
+        </figure>
+        <strong>Anoj Rai</strong>
+        <span>Based in Kathmandu, Nepal</span>
+      </div>
+    </div>
+
+    <section id="about" class="about grid">
+      <h2>About</h2>
+      <div>
+        <p class="lead">Hi, I’m Anoj Rai.</p>
+        <p>I’m a Christian who loves learning, growing, and exploring new things. I came to know Jesus personally at the age of 18, when I moved to Kathmandu for my studies and became part of Kathmandu Community Baptist Church.</p>
+        <p>Since then, my faith in Christ has become an important part of my life. I’m still growing in my walk with Him, learning new things, and discovering God’s purpose for my life.</p>
+        <p>I’m also passionate about technology, creativity, and continuous learning. This website is a little space to share my journey, interests, and the things I’m learning along the way.</p>
+        <p class="amen">All glory to God!</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact grid">
+      <h2>Contact</h2>
+      <div>
+        <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+        <div class="links">
+          <a href="https://www.facebook.com/your-username" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.instagram.com/your-username" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 Anoj Rai</span>
+    <button class="theme" id="theme" type="button">Switch theme</button>
+  </footer>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>

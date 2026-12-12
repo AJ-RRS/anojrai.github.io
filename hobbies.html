@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hobbies — Anoj Rai</title>
+<meta name="description" content="The things Anoj Rai enjoys: learning, playing with AI, music and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="name" href="index.html">Anoj Rai</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Primary">
+      <ul class="menu">
+        <li class="dd">
+          <button class="dd-btn" type="button" aria-expanded="false">About<span class="caret" aria-hidden="true"></span></button>
+          <ul class="dd-menu">
+            <li><a href="index.html#about">About Me</a></li>
+            <li class="dd">
+              <div class="dd-row"><a href="hobbies.html" aria-current="page">Hobbies</a><button class="chev" type="button" aria-expanded="false" aria-label="Show hobbies menu"><span class="caret" aria-hidden="true"></span></button></div>
+              <ul class="dd-menu">
+                <li><a href="hobbies.html#learning">Learning</a></li>
+                <li><a href="hobbies.html#ai">Playing with AI</a></li>
+                <li><a href="hobbies.html#music">Music</a></li>
+                <li><a href="hobbies.html#writing">Writing</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="thoughts.html">Thoughts</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <main class="page">
+    <div class="page-head">
+      <h1>Hobbies</h1>
+      <p>The things I enjoy outside of work. Tap a section to open it.</p>
+    </div>
+
+    <details class="hobby" id="learning">
+      <summary>Learning</summary>
+      <div class="body">
+        <p>I love picking up new skills and ideas, and I never want to stop. Learning keeps me curious and humble, and it’s part of how I keep growing.</p>
+        <p>Add what you’re learning right now here: books, courses, skills or topics.</p>
+      </div>
+    </details>
+
+    <details class="hobby" id="ai">
+      <summary>Playing with AI</summary>
+      <div class="body">
+        <p>I enjoy experimenting with AI tools to see what’s possible, from writing and design to building small websites and projects.</p>
+        <p>Add your favourite tools, experiments or things you’ve built here.</p>
+      </div>
+    </details>
+
+    <details class="hobby" id="music">
+      <summary>Music</summary>
+      <div class="body">
+        <p>Music is part of my everyday life. These are songs I keep coming back to. Tap a song to listen.</p>
+        <div class="songs" id="song-list" aria-live="polite"></div>
+        <noscript><p>Please turn on JavaScript to see the song list.</p></noscript>
+      </div>
+    </details>
+
+    <details class="hobby" id="writing">
+      <summary>Writing</summary>
+      <div class="body">
+        <p><span class="soon">Coming soon</span></p>
+        <p>I’m working on my first articles. Check back soon.</p>
+        <div class="posts" id="posts">
+          <!-- To add an article, copy this block and fill it in:
+          <article class="post">
+            <h3>Article title</h3>
+            <p class="meta">12 December 2026</p>
+            <p>One or two sentences about the article.</p>
+            <a href="articles/your-article.html">Read article</a>
+          </article>
+          -->
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <footer>
+    <span>© 2026 Anoj Rai</span>
+    <button class="theme" id="theme" type="button">Switch theme</button>
+  </footer>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
